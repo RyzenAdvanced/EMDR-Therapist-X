@@ -1,0 +1,6 @@
+{
+  "name": "EMDR Therapy",
+  "description": "An elegant EMDR therapy app with ASMR visuals and bilateral sound stimulation, featuring a sleek, dark aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
